@@ -1,0 +1,8 @@
+{
+  "id": "example-college-circulars",
+  "company": "Example Institute of Technology",
+  "kind": "circular",
+  "url": "https://placements.example.edu/notices",
+  "poll_minutes": 720,
+  "parser": "generic"
+}

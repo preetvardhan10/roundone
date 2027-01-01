@@ -1,0 +1,8 @@
+{
+  "id": "acme-careers",
+  "company": "Acme Corp",
+  "kind": "career_page",
+  "url": "https://acme.example/careers",
+  "poll_minutes": 360,
+  "parser": "generic"
+}
