@@ -17,6 +17,8 @@ class Settings(BaseSettings):
     app_name: str = "RoundOne"
     environment: str = "local"
     log_level: str = "INFO"
+    host: str = "127.0.0.1"
+    port: int = 8000
     # Storage for ingested postings and briefs; a local file until Phase 2 needs more.
     database_url: str = "sqlite:///./roundone.db"
 
